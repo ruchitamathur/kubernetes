@@ -20,3 +20,10 @@ metadata:
   name: prod
   labels:
     name: prod
+---
+apiVersion: v1
+kind: Namespace 
+metadata:
+  name: test
+  labels:
+    name: test
